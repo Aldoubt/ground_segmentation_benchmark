@@ -1,0 +1,8 @@
+dataset:
+  name: greenhouse_map_01
+algorithm:
+  backend: placeholder
+  max_window_size: 20
+  slope: 0.7
+  initial_distance: 0.1
+  max_distance: 0.3

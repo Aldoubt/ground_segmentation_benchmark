@@ -1,0 +1,8 @@
+dataset:
+  name: greenhouse_map_01
+algorithm:
+  backend: placeholder
+  resolution: 0.05
+  threshold: 0.05
+  rigidness: 2
+  executable: ""

@@ -1,0 +1,9 @@
+dataset:
+  name: greenhouse_map_01
+algorithm:
+  tile_size: 2.0
+  tile_overlap: 0.2
+  distance_threshold: 0.05
+  max_ground_angle_deg: 15
+  random_seed: 42
+  iterations: 120

@@ -1,0 +1,45 @@
+common_config: configs/common.yaml
+runs:
+  - algorithm: ransac_global
+    config: configs/algorithms/ransac_global.yaml
+    run_id: run_001
+    overrides:
+      distance_threshold: 0.03
+      max_ground_angle_deg: 10
+  - algorithm: ransac_global
+    config: configs/algorithms/ransac_global.yaml
+    run_id: run_002
+    overrides:
+      distance_threshold: 0.05
+      max_ground_angle_deg: 15
+  - algorithm: ransac_tiled
+    config: configs/algorithms/ransac_tiled.yaml
+    run_id: run_001
+    overrides:
+      tile_size: 1.0
+  - algorithm: ransac_tiled
+    config: configs/algorithms/ransac_tiled.yaml
+    run_id: run_002
+    overrides:
+      tile_size: 2.0
+  - algorithm: elevation_grid
+    config: configs/algorithms/elevation_grid.yaml
+    run_id: run_001
+    overrides:
+      initial_ground_mode: min
+      ground_height_threshold: 0.05
+  - algorithm: elevation_grid
+    config: configs/algorithms/elevation_grid.yaml
+    run_id: run_002
+    overrides:
+      initial_ground_mode: percentile_20
+      ground_height_threshold: 0.10
+  - algorithm: pmf
+    config: configs/algorithms/pmf.yaml
+    run_id: run_001
+  - algorithm: csf
+    config: configs/algorithms/csf.yaml
+    run_id: run_001
+  - algorithm: gseg3d
+    config: configs/algorithms/gseg3d.yaml
+    run_id: run_001

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.tmp/
+build/
+dist/
+results/
+data/raw/
+data/processed/
+*.bag
+*.pcd
+!configs/**/*.pcd

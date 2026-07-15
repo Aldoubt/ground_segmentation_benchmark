@@ -1,0 +1,33 @@
+检测 Ubuntu 版本: focal
+适配到的 ROS 发行版: noetic
+[31m[ERROR] [1767688752.788497116]: [registerPublisher] Failed to contact master at [localhost:11311].  Retrying...[0m
+[33m[ WARN] [1767689431.322327355]: Shutdown request received.[0m
+[33m[ WARN] [1767689431.324350350]: Reason given for shutdown: [user request][0m
+[0m[ INFO] [1767688767.154185111]: Connected to master at [localhost:11311][0m
+[0m[ INFO] [1767688767.155665164]: Subscribing to /left_camera/image[0m
+[0m[ INFO] [1767688767.159471667]: Subscribing to /livox/imu[0m
+[0m[ INFO] [1767688767.161451319]: Subscribing to /livox/lidar[0m
+[0m[ INFO] [1767688767.163054665]: Subscribing to /right_camera/image[0m
+[0m[ INFO] [1767688767.165106469]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_0.bag'.[0m
+[0m[ INFO] [1767688827.165017899]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_0.bag'.[0m
+[0m[ INFO] [1767688827.167532947]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_1.bag'.[0m
+[0m[ INFO] [1767688887.168773806]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_1.bag'.[0m
+[0m[ INFO] [1767688887.171793693]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_2.bag'.[0m
+[0m[ INFO] [1767688947.168924411]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_2.bag'.[0m
+[0m[ INFO] [1767688947.171458737]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_3.bag'.[0m
+[0m[ INFO] [1767689007.174763999]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_3.bag'.[0m
+[0m[ INFO] [1767689007.182072194]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_4.bag'.[0m
+[0m[ INFO] [1767689067.168959944]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_4.bag'.[0m
+[0m[ INFO] [1767689067.285740161]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_5.bag'.[0m
+[0m[ INFO] [1767689127.168449606]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_5.bag'.[0m
+[0m[ INFO] [1767689127.203029404]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_6.bag'.[0m
+[0m[ INFO] [1767689187.168149987]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_6.bag'.[0m
+[0m[ INFO] [1767689187.171237381]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_7.bag'.[0m
+[0m[ INFO] [1767689247.168072501]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_7.bag'.[0m
+[0m[ INFO] [1767689247.196263104]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_8.bag'.[0m
+[0m[ INFO] [1767689307.167728847]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_8.bag'.[0m
+[0m[ INFO] [1767689307.201846843]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_9.bag'.[0m
+[0m[ INFO] [1767689367.168053610]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_9.bag'.[0m
+[0m[ INFO] [1767689367.172678706]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_10.bag'.[0m
+[0m[ INFO] [1767689427.192269918]: Closing '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_10.bag'.[0m
+[0m[ INFO] [1767689427.205408430]: Recording to '/home/handsfree/??????/PCD_Result/DataBag_2026-01-06-16-39-11/data_11.bag'.[0m

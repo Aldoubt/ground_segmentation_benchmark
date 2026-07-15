@@ -1,0 +1,8 @@
+roi:
+  name: roi_01_flat_aisle
+  min_x: 0.0
+  max_x: 5.0
+  min_y: 0.0
+  max_y: 10.0
+  min_z: -2.0
+  max_z: 3.0
